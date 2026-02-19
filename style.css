@@ -1,0 +1,29 @@
+body {
+  background: #b5d6cf;
+  font-family: 'Arial', sans-serif;
+}
+
+  h1 {
+    text-align: center;
+    font-size: 2em;
+    color: #0f0202; 
+    margin-top: 50px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4); 
+    animation: pulse 1.5s infinite alternate;}
+
+   /* table {
+      text-emphasis: center;
+      font-size: 16px;
+      margin-top: ;
+  
+    }
+  */
+ 
+  .container {
+   font-family: 'Arial', sans-serif;
+    color: black;
+    margin-top: 30px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3); 
+  }
+
+  
